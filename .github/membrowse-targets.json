@@ -1,0 +1,242 @@
+[
+  {
+    "target_name": "NUCLEO_C092RC",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_C092RC -S CI/build/examples/BareMinimum -B build-NUCLEO_C092RC -G Ninja && ninja -C build-NUCLEO_C092RC",
+    "elf": "build-NUCLEO_C092RC/BareMinimum.elf",
+    "ld": "variants/STM32C0xx/C092RBT_C092RC(I-T)/ldscript.ld",
+    "map_file": "build-NUCLEO_C092RC/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=30720",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_C562RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_C562RE -S CI/build/examples/BareMinimum -B build-NUCLEO_C562RE -G Ninja && ninja -C build-NUCLEO_C562RE",
+    "elf": "build-NUCLEO_C562RE/BareMinimum.elf",
+    "ld": "variants/STM32C5xx/C552R(C-E)Tx(J)_C562RETx(J)/ldscript.ld",
+    "map_file": "build-NUCLEO_C562RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=131072",
+    "skip_sections": ".heap"
+  },
+  {
+    "target_name": "NUCLEO_F091RC",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F091RC -S CI/build/examples/BareMinimum -B build-NUCLEO_F091RC -G Ninja && ninja -C build-NUCLEO_F091RC",
+    "elf": "build-NUCLEO_F091RC/BareMinimum.elf",
+    "ld": "variants/STM32F0xx/F091RBT_F091RC(H-T-Y)/ldscript.ld",
+    "map_file": "build-NUCLEO_F091RC/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=32768",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_F103RB",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F103RB -S CI/build/examples/BareMinimum -B build-NUCLEO_F103RB -G Ninja && ninja -C build-NUCLEO_F103RB",
+    "elf": "build-NUCLEO_F103RB/BareMinimum.elf",
+    "ld": "variants/STM32F1xx/F103R(8-B)T/ldscript.ld",
+    "map_file": "build-NUCLEO_F103RB/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=131072 LD_MAX_DATA_SIZE=20480",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_F207ZG",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F207ZG -S CI/build/examples/BareMinimum -B build-NUCLEO_F207ZG -G Ninja && ninja -C build-NUCLEO_F207ZG",
+    "elf": "build-NUCLEO_F207ZG/BareMinimum.elf",
+    "ld": "variants/STM32F2xx/F207Z(C-E-F-G)T_F217Z(E-G)T/ldscript.ld",
+    "map_file": "build-NUCLEO_F207ZG/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=1048576 LD_MAX_DATA_SIZE=131072",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_F303RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F303RE -S CI/build/examples/BareMinimum -B build-NUCLEO_F303RE -G Ninja && ninja -C build-NUCLEO_F303RE",
+    "elf": "build-NUCLEO_F303RE/BareMinimum.elf",
+    "ld": "variants/STM32F3xx/F303R(D-E)T/ldscript.ld",
+    "map_file": "build-NUCLEO_F303RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=65536",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_F411RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F411RE -S CI/build/examples/BareMinimum -B build-NUCLEO_F411RE -G Ninja && ninja -C build-NUCLEO_F411RE",
+    "elf": "build-NUCLEO_F411RE/BareMinimum.elf",
+    "ld": "variants/STM32F4xx/F411R(C-E)T/ldscript.ld",
+    "map_file": "build-NUCLEO_F411RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=131072",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_F767ZI",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_F767ZI -S CI/build/examples/BareMinimum -B build-NUCLEO_F767ZI -G Ninja && ninja -C build-NUCLEO_F767ZI",
+    "elf": "build-NUCLEO_F767ZI/BareMinimum.elf",
+    "ld": "variants/STM32F7xx/F765Z(G-I)T_F767Z(G-I)T_F777ZIT/ldscript.ld",
+    "map_file": "build-NUCLEO_F767ZI/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=2097152 LD_MAX_DATA_SIZE=524288",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_G0B1RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_G0B1RE -S CI/build/examples/BareMinimum -B build-NUCLEO_G0B1RE -G Ninja && ninja -C build-NUCLEO_G0B1RE",
+    "elf": "build-NUCLEO_G0B1RE/BareMinimum.elf",
+    "ld": "variants/STM32G0xx/G0B1R(B-C-E)T_G0C1R(C-E)T/ldscript.ld",
+    "map_file": "build-NUCLEO_G0B1RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=147456",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_G474RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_G474RE -S CI/build/examples/BareMinimum -B build-NUCLEO_G474RE -G Ninja && ninja -C build-NUCLEO_G474RE",
+    "elf": "build-NUCLEO_G474RE/BareMinimum.elf",
+    "ld": "variants/STM32G4xx/G473R(B-C)T_G473RETx(Z)_G474R(B-C-E)T_G483RET_G484RET/ldscript.ld",
+    "map_file": "build-NUCLEO_G474RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=131072",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_H563ZI",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_H563ZI -S CI/build/examples/BareMinimum -B build-NUCLEO_H563ZI -G Ninja && ninja -C build-NUCLEO_H563ZI",
+    "elf": "build-NUCLEO_H563ZI/BareMinimum.elf",
+    "ld": "variants/STM32H5xx/H563Z(G-I)T_H573ZIT/ldscript.ld",
+    "map_file": "build-NUCLEO_H563ZI/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=2097152 LD_MAX_DATA_SIZE=655360",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_H743ZI2",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_H743ZI2 -S CI/build/examples/BareMinimum -B build-NUCLEO_H743ZI2 -G Ninja && ninja -C build-NUCLEO_H743ZI2",
+    "elf": "build-NUCLEO_H743ZI2/BareMinimum.elf",
+    "ld": "variants/STM32H7xx/H742Z(G-I)T_H743Z(G-I)T_H747A(G-I)I_H747I(G-I)T_H750ZBT_H753ZIT_H757AII_H757IIT/ldscript.ld",
+    "map_file": "build-NUCLEO_H743ZI2/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=2097152 LD_MAX_DATA_SIZE=524288",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_L073RZ",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_L073RZ -S CI/build/examples/BareMinimum -B build-NUCLEO_L073RZ -G Ninja && ninja -C build-NUCLEO_L073RZ",
+    "elf": "build-NUCLEO_L073RZ/BareMinimum.elf",
+    "ld": "variants/STM32L0xx/L072R(B-Z)T_L073R(B-Z)T_L083R(B-Z)T/ldscript.ld",
+    "map_file": "build-NUCLEO_L073RZ/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=196608 LD_MAX_DATA_SIZE=20480",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_L152RE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_L152RE -S CI/build/examples/BareMinimum -B build-NUCLEO_L152RE -G Ninja && ninja -C build-NUCLEO_L152RE",
+    "elf": "build-NUCLEO_L152RE/BareMinimum.elf",
+    "ld": "variants/STM32L1xx/L151RET_L152RET_L162RET/ldscript.ld",
+    "map_file": "build-NUCLEO_L152RE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=81920",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_L476RG",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_L476RG -S CI/build/examples/BareMinimum -B build-NUCLEO_L476RG -G Ninja && ninja -C build-NUCLEO_L476RG",
+    "elf": "build-NUCLEO_L476RG/BareMinimum.elf",
+    "ld": "variants/STM32L4xx/L475R(C-E-G)T_L476R(C-E-G)T_L486RGT/ldscript.ld",
+    "map_file": "build-NUCLEO_L476RG/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=1048576 LD_MAX_DATA_SIZE=98304",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_L552ZE_Q",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_L552ZE_Q -S CI/build/examples/BareMinimum -B build-NUCLEO_L552ZE_Q -G Ninja && ninja -C build-NUCLEO_L552ZE_Q",
+    "elf": "build-NUCLEO_L552ZE_Q/BareMinimum.elf",
+    "ld": "variants/STM32L5xx/L552Z(C-E)TxQ_L562ZETxQ/ldscript.ld",
+    "map_file": "build-NUCLEO_L552ZE_Q/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=196608",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_U083RC",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_U083RC -S CI/build/examples/BareMinimum -B build-NUCLEO_U083RC -G Ninja && ninja -C build-NUCLEO_U083RC",
+    "elf": "build-NUCLEO_U083RC/BareMinimum.elf",
+    "ld": "variants/STM32U0xx/U073R(8-B-C)(I-T)_U083RC(I-T)/ldscript.ld",
+    "map_file": "build-NUCLEO_U083RC/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=40960",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_U385RG_Q",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_U385RG_Q -S CI/build/examples/BareMinimum -B build-NUCLEO_U385RG_Q -G Ninja && ninja -C build-NUCLEO_U385RG_Q",
+    "elf": "build-NUCLEO_U385RG_Q/BareMinimum.elf",
+    "ld": "variants/STM32U3xx/U375R(E-G)TxQ_U385RGTxQ/ldscript.ld",
+    "map_file": "build-NUCLEO_U385RG_Q/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=1048576 LD_MAX_DATA_SIZE=262144",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_U575ZI_Q",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_U575ZI_Q -S CI/build/examples/BareMinimum -B build-NUCLEO_U575ZI_Q -G Ninja && ninja -C build-NUCLEO_U575ZI_Q",
+    "elf": "build-NUCLEO_U575ZI_Q/BareMinimum.elf",
+    "ld": "variants/STM32U5xx/U575Z(G-I)TxQ_U585ZITxQ/ldscript.ld",
+    "map_file": "build-NUCLEO_U575ZI_Q/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=2097152 LD_MAX_DATA_SIZE=786432",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_WB09KE",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_WB09KE -S CI/build/examples/BareMinimum -B build-NUCLEO_WB09KE -G Ninja && ninja -C build-NUCLEO_WB09KE",
+    "elf": "build-NUCLEO_WB09KE/BareMinimum.elf",
+    "ld": "variants/STM32WB0x/WB05KZV_WB05TZF_WB09KEV_WB09TEF/ldscript.ld",
+    "map_file": "build-NUCLEO_WB09KE/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=65536",
+    "skip_sections": ".heap"
+  },
+  {
+    "target_name": "P_NUCLEO_WB55RG",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=P_NUCLEO_WB55RG -S CI/build/examples/BareMinimum -B build-P_NUCLEO_WB55RG -G Ninja && ninja -C build-P_NUCLEO_WB55RG",
+    "elf": "build-P_NUCLEO_WB55RG/BareMinimum.elf",
+    "ld": "variants/STM32WBxx/WB55R(C-E-G)V/ldscript.ld",
+    "map_file": "build-P_NUCLEO_WB55RG/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=524288 LD_MAX_DATA_SIZE=196608",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_WBA55CG",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_WBA55CG -S CI/build/examples/BareMinimum -B build-NUCLEO_WBA55CG -G Ninja && ninja -C build-NUCLEO_WBA55CG",
+    "elf": "build-NUCLEO_WBA55CG/BareMinimum.elf",
+    "ld": "variants/STM32WBAxx/WBA55C(E-G)U/ldscript.ld",
+    "map_file": "build-NUCLEO_WBA55CG/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=1048576 LD_MAX_DATA_SIZE=131072",
+    "skip_sections": "._user_heap_stack"
+  },
+  {
+    "target_name": "NUCLEO_WL33CC1",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_WL33CC1 -S CI/build/examples/BareMinimum -B build-NUCLEO_WL33CC1 -G Ninja && ninja -C build-NUCLEO_WL33CC1",
+    "elf": "build-NUCLEO_WL33CC1/BareMinimum.elf",
+    "ld": "variants/STM32WL3x/WL33C(8-B-C)Vx(X)/ldscript.ld",
+    "map_file": "build-NUCLEO_WL33CC1/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=32768",
+    "skip_sections": ".heap"
+  },
+  {
+    "target_name": "NUCLEO_WL55JC1",
+    "setup_cmd": "sudo apt-get update && sudo apt-get install -y ninja-build && pip install jinja2",
+    "build_cmd": "cmake -DBOARDNAME=NUCLEO_WL55JC1 -S CI/build/examples/BareMinimum -B build-NUCLEO_WL55JC1 -G Ninja && ninja -C build-NUCLEO_WL55JC1",
+    "elf": "build-NUCLEO_WL55JC1/BareMinimum.elf",
+    "ld": "variants/STM32WLxx/WL54JCI_WL55JCI_WLE4J(8-B-C)I_WLE5J(8-B-C)I/ldscript.ld",
+    "map_file": "build-NUCLEO_WL55JC1/BareMinimum.map",
+    "linker_vars": "LD_FLASH_OFFSET=0x0 LD_MAX_SIZE=262144 LD_MAX_DATA_SIZE=65536",
+    "skip_sections": "._user_heap_stack"
+  }
+]
